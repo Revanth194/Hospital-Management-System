@@ -1,0 +1,6 @@
+2026-02-06T16:40:59.494+05:30  INFO 29432 --- [hms] [restartedMain] com.codegnan.HmsApplication              : Starting HmsApplication using Java 21.0.7 with PID 29432 (C:\Users\Revanth\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\hms\target\classes started by Revanth in C:\Users\Revanth\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\hms)
+2026-02-06T16:40:59.510+05:30 DEBUG 29432 --- [hms] [restartedMain] com.codegnan.HmsApplication              : Running with Spring Boot v4.0.0, Spring v7.0.1
+2026-02-06T16:40:59.514+05:30  INFO 29432 --- [hms] [restartedMain] com.codegnan.HmsApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-02-06T16:40:59.681+05:30  INFO 29432 --- [hms] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-06T16:40:59.682+05:30  INFO 29432 --- [hms] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-06T16:41:02.029+05:30  INFO 29432 --- [hms] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
